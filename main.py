@@ -30,4 +30,5 @@ while(game):
         game=False
         break
     print(stages.stages[lives])
+    //End of this program 
     
